@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T04:51:02.918552+00:00",
-  "current_week": 14,
+  "generated_at": "2026-12-16T21:59:23.522407+00:00",
+  "current_week": 15,
   "save_threshold": 0.12,
   "safe_enough": 0.55,
   "teams": {
@@ -152,7 +152,7 @@
           "date": "2026-12-20T21:05Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.3889695010658605
+          "combined_prob": 0.36386118334801953
         },
         {
           "week": 16,
@@ -162,7 +162,7 @@
           "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.284
+          "combined_prob": 0.3299695010658604
         },
         {
           "week": 17,
@@ -172,7 +172,7 @@
           "date": "2027-01-03T21:05Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.465
+          "combined_prob": 0.489
         },
         {
           "week": 18,
@@ -182,12 +182,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.047
+          "combined_prob": 0.044000000000000004
         }
       ],
-      "this_week_prob": null,
+      "this_week_prob": 0.36386118334801953,
       "best_future_week": 17,
-      "best_future_prob": 0.465,
+      "best_future_prob": 0.489,
       "save_for_later": false
     },
     "ATL": {
@@ -326,9 +326,9 @@
           "opponent_name": "Cleveland Browns",
           "is_home": false,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.3934695010658604
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -338,17 +338,17 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.3032441571119576
+          "combined_prob": 0.26962959810524756
         },
         {
           "week": 16,
           "opponent_abbr": "TB",
           "opponent_name": "Tampa Bay Buccaneers",
           "is_home": true,
-          "date": "2026-12-27T05:00Z",
+          "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.256
+          "combined_prob": 0.2895831147871697
         },
         {
           "week": 17,
@@ -358,7 +358,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.529
+          "combined_prob": 0.434
         },
         {
           "week": 18,
@@ -368,12 +368,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.26899999999999996
+          "combined_prob": 0.223
         }
       ],
-      "this_week_prob": 0.3934695010658604,
+      "this_week_prob": 0.26962959810524756,
       "best_future_week": 17,
-      "best_future_prob": 0.529,
+      "best_future_prob": 0.434,
       "save_for_later": false
     },
     "BAL": {
@@ -512,9 +512,9 @@
           "opponent_name": "Tampa Bay Buccaneers",
           "is_home": true,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.47096158185820247
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -524,7 +524,7 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.3525362012844198
+          "combined_prob": 0.3829118259963532
         },
         {
           "week": 16,
@@ -534,7 +534,7 @@
           "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.653
+          "combined_prob": 0.5678616052626302
         },
         {
           "week": 17,
@@ -544,7 +544,7 @@
           "date": "2027-01-01T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.226
+          "combined_prob": 0.218
         },
         {
           "week": 18,
@@ -554,12 +554,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.354
+          "combined_prob": 0.42
         }
       ],
-      "this_week_prob": 0.47096158185820247,
+      "this_week_prob": 0.3829118259963532,
       "best_future_week": 16,
-      "best_future_prob": 0.653,
+      "best_future_prob": 0.5678616052626302,
       "save_for_later": false
     },
     "BUF": {
@@ -698,9 +698,9 @@
           "opponent_name": "Green Bay Packers",
           "is_home": false,
           "date": "2026-12-14T01:20Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.5796592490564012
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -710,7 +710,7 @@
           "date": "2026-12-20T01:20Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.5527282241728562
+          "combined_prob": 0.5884483559258373
         },
         {
           "week": 16,
@@ -720,7 +720,7 @@
           "date": "2026-12-25T21:30Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.5710000000000001
+          "combined_prob": 0.574494787489976
         },
         {
           "week": 17,
@@ -730,7 +730,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.899
+          "combined_prob": 0.885
         },
         {
           "week": 18,
@@ -740,12 +740,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.8590000000000001
+          "combined_prob": 0.861
         }
       ],
-      "this_week_prob": 0.5796592490564012,
+      "this_week_prob": 0.5884483559258373,
       "best_future_week": 17,
-      "best_future_prob": 0.899,
+      "best_future_prob": 0.885,
       "save_for_later": true
     },
     "CAR": {
@@ -884,9 +884,9 @@
           "opponent_name": "New Orleans Saints",
           "is_home": true,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.69934158560667
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -896,17 +896,17 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.37177755355479664
+          "combined_prob": 0.37187659558445146
         },
         {
           "week": 16,
           "opponent_abbr": "PIT",
           "opponent_name": "Pittsburgh Steelers",
           "is_home": false,
-          "date": "2026-12-27T05:00Z",
+          "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.348
+          "combined_prob": 0.4311265741707889
         },
         {
           "week": 17,
@@ -916,7 +916,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.336
+          "combined_prob": 0.32899999999999996
         },
         {
           "week": 18,
@@ -926,12 +926,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.7290000000000001
+          "combined_prob": 0.775
         }
       ],
-      "this_week_prob": 0.69934158560667,
+      "this_week_prob": 0.37187659558445146,
       "best_future_week": 18,
-      "best_future_prob": 0.7290000000000001,
+      "best_future_prob": 0.775,
       "save_for_later": false
     },
     "CHI": {
@@ -1070,9 +1070,9 @@
           "opponent_name": "Miami Dolphins",
           "is_home": false,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.8901165413533835
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -1082,7 +1082,7 @@
           "date": "2026-12-20T01:20Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.4452717758271438
+          "combined_prob": 0.4100516440741626
         },
         {
           "week": 16,
@@ -1092,7 +1092,7 @@
           "date": "2026-12-25T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.655
+          "combined_prob": 0.6527586989409986
         },
         {
           "week": 17,
@@ -1102,7 +1102,7 @@
           "date": "2027-01-03T21:25Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.581
+          "combined_prob": 0.5820000000000001
         },
         {
           "week": 18,
@@ -1112,12 +1112,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.526
+          "combined_prob": 0.523
         }
       ],
-      "this_week_prob": 0.8901165413533835,
+      "this_week_prob": 0.4100516440741626,
       "best_future_week": 16,
-      "best_future_prob": 0.655,
+      "best_future_prob": 0.6527586989409986,
       "save_for_later": false
     },
     "CIN": {
@@ -1256,9 +1256,9 @@
           "opponent_name": "Kansas City Chiefs",
           "is_home": true,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.43043485665625886
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -1268,17 +1268,17 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.6267224464452033
+          "combined_prob": 0.6266234044155485
         },
         {
           "week": 16,
           "opponent_abbr": "IND",
           "opponent_name": "Indianapolis Colts",
           "is_home": false,
-          "date": "2026-12-27T05:00Z",
+          "date": "2026-12-26T21:30Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.725
+          "combined_prob": 0.7417778633795584
         },
         {
           "week": 17,
@@ -1288,7 +1288,7 @@
           "date": "2027-01-01T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.772
+          "combined_prob": 0.78
         },
         {
           "week": 18,
@@ -1298,13 +1298,13 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.8540000000000001
+          "combined_prob": 0.823
         }
       ],
-      "this_week_prob": 0.43043485665625886,
+      "this_week_prob": 0.6266234044155485,
       "best_future_week": 18,
-      "best_future_prob": 0.8540000000000001,
-      "save_for_later": false
+      "best_future_prob": 0.823,
+      "save_for_later": true
     },
     "CLE": {
       "id": "5",
@@ -1442,9 +1442,9 @@
           "opponent_name": "Atlanta Falcons",
           "is_home": true,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.6050304989341395
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -1454,7 +1454,7 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.36192512908777963
+          "combined_prob": 0.40336130151405425
         },
         {
           "week": 16,
@@ -1464,7 +1464,7 @@
           "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.344
+          "combined_prob": 0.4306383947373699
         },
         {
           "week": 17,
@@ -1474,7 +1474,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.447
+          "combined_prob": 0.474
         },
         {
           "week": 18,
@@ -1484,12 +1484,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.14400000000000002
+          "combined_prob": 0.175
         }
       ],
-      "this_week_prob": 0.6050304989341395,
+      "this_week_prob": 0.40336130151405425,
       "best_future_week": 17,
-      "best_future_prob": 0.447,
+      "best_future_prob": 0.474,
       "save_for_later": false
     },
     "DAL": {
@@ -1640,7 +1640,7 @@
           "date": "2026-12-20T21:25Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.30000918055083303
+          "combined_prob": 0.34144876170872474
         },
         {
           "week": 16,
@@ -1650,7 +1650,7 @@
           "date": "2026-12-28T01:20Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.402
+          "combined_prob": 0.37918082682073484
         },
         {
           "week": 17,
@@ -1660,7 +1660,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.6729999999999999
+          "combined_prob": 0.698
         },
         {
           "week": 18,
@@ -1670,12 +1670,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.578
+          "combined_prob": 0.5660000000000001
         }
       ],
-      "this_week_prob": null,
+      "this_week_prob": 0.34144876170872474,
       "best_future_week": 17,
-      "best_future_prob": 0.6729999999999999,
+      "best_future_prob": 0.698,
       "save_for_later": false
     },
     "DEN": {
@@ -1814,9 +1814,9 @@
           "opponent_name": "New York Jets",
           "is_home": false,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.6423442332233953
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -1826,7 +1826,7 @@
           "date": "2026-12-20T21:25Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.7370201725901873
+          "combined_prob": 0.7798999326633229
         },
         {
           "week": 16,
@@ -1836,7 +1836,7 @@
           "date": "2026-12-25T21:30Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.426
+          "combined_prob": 0.4240052125100241
         },
         {
           "week": 17,
@@ -1846,7 +1846,7 @@
           "date": "2027-01-03T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.625
+          "combined_prob": 0.614
         },
         {
           "week": 18,
@@ -1856,12 +1856,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.755
+          "combined_prob": 0.74
         }
       ],
-      "this_week_prob": 0.6423442332233953,
+      "this_week_prob": 0.7798999326633229,
       "best_future_week": 18,
-      "best_future_prob": 0.755,
+      "best_future_prob": 0.74,
       "save_for_later": false
     },
     "DET": {
@@ -2000,9 +2000,9 @@
           "opponent_name": "Tennessee Titans",
           "is_home": true,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.835238066527455
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -2012,7 +2012,7 @@
           "date": "2026-12-21T01:20Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.46425396825396825
+          "combined_prob": 0.42140142961309857
         },
         {
           "week": 16,
@@ -2022,7 +2022,7 @@
           "date": "2026-12-29T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.755
+          "combined_prob": 0.7357944785276074
         },
         {
           "week": 17,
@@ -2042,12 +2042,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.534
+          "combined_prob": 0.504
         }
       ],
-      "this_week_prob": 0.835238066527455,
+      "this_week_prob": 0.42140142961309857,
       "best_future_week": 16,
-      "best_future_prob": 0.755,
+      "best_future_prob": 0.7357944785276074,
       "save_for_later": false
     },
     "GB": {
@@ -2186,9 +2186,9 @@
           "opponent_name": "Buffalo Bills",
           "is_home": true,
           "date": "2026-12-14T01:20Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.41884075094359874
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -2198,7 +2198,7 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.8854286618158811
+          "combined_prob": 0.8669404432132964
         },
         {
           "week": 16,
@@ -2208,7 +2208,7 @@
           "date": "2026-12-25T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.34299999999999997
+          "combined_prob": 0.3457413010590015
         },
         {
           "week": 17,
@@ -2218,7 +2218,7 @@
           "date": "2027-01-05T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.507
+          "combined_prob": 0.528
         },
         {
           "week": 18,
@@ -2228,12 +2228,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.46299999999999997
+          "combined_prob": 0.49200000000000005
         }
       ],
-      "this_week_prob": 0.41884075094359874,
-      "best_future_week": 15,
-      "best_future_prob": 0.8854286618158811,
+      "this_week_prob": 0.8669404432132964,
+      "best_future_week": 17,
+      "best_future_prob": 0.528,
       "save_for_later": false
     },
     "HOU": {
@@ -2372,9 +2372,9 @@
           "opponent_name": "Washington Commanders",
           "is_home": false,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.6091556242354002
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -2384,7 +2384,7 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.46880160126693643
+          "combined_prob": 0.563023489111818
         },
         {
           "week": 16,
@@ -2394,7 +2394,7 @@
           "date": "2026-12-25T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.7440000000000001
+          "combined_prob": 0.7731600026700487
         },
         {
           "week": 17,
@@ -2404,7 +2404,7 @@
           "date": "2027-01-05T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.489
+          "combined_prob": 0.46799999999999997
         },
         {
           "week": 18,
@@ -2414,12 +2414,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.8240000000000001
+          "combined_prob": 0.812
         }
       ],
-      "this_week_prob": 0.6091556242354002,
+      "this_week_prob": 0.563023489111818,
       "best_future_week": 18,
-      "best_future_prob": 0.8240000000000001,
+      "best_future_prob": 0.812,
       "save_for_later": true
     },
     "IND": {
@@ -2558,9 +2558,9 @@
           "opponent_name": "Philadelphia Eagles",
           "is_home": false,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.4811745939358665
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -2570,17 +2570,17 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.48960271460014676
+          "combined_prob": 0.535157824933687
         },
         {
           "week": 16,
           "opponent_abbr": "CIN",
           "opponent_name": "Cincinnati Bengals",
           "is_home": true,
-          "date": "2026-12-27T05:00Z",
+          "date": "2026-12-26T21:30Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.273
+          "combined_prob": 0.25672213662044174
         },
         {
           "week": 17,
@@ -2590,7 +2590,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.5489999999999999
+          "combined_prob": 0.522
         },
         {
           "week": 18,
@@ -2600,12 +2600,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.231
+          "combined_prob": 0.254
         }
       ],
-      "this_week_prob": 0.4811745939358665,
+      "this_week_prob": 0.535157824933687,
       "best_future_week": 17,
-      "best_future_prob": 0.5489999999999999,
+      "best_future_prob": 0.522,
       "save_for_later": false
     },
     "JAX": {
@@ -2744,9 +2744,9 @@
           "opponent_name": "Pittsburgh Steelers",
           "is_home": true,
           "date": "2026-12-15T01:15Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.6927510577488862
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -2756,7 +2756,7 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.5291983987330635
+          "combined_prob": 0.434976510888182
         },
         {
           "week": 16,
@@ -2766,7 +2766,7 @@
           "date": "2026-12-28T01:20Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.594
+          "combined_prob": 0.6193191731792651
         },
         {
           "week": 17,
@@ -2776,7 +2776,7 @@
           "date": "2027-01-03T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.785
+          "combined_prob": 0.8009999999999999
         },
         {
           "week": 18,
@@ -2786,12 +2786,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.767
+          "combined_prob": 0.7440000000000001
         }
       ],
-      "this_week_prob": 0.6927510577488862,
+      "this_week_prob": 0.434976510888182,
       "best_future_week": 17,
-      "best_future_prob": 0.785,
+      "best_future_prob": 0.8009999999999999,
       "save_for_later": false
     },
     "KC": {
@@ -2930,9 +2930,9 @@
           "opponent_name": "Cincinnati Bengals",
           "is_home": false,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.5680651433437411
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -2942,7 +2942,7 @@
           "date": "2026-12-22T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.8352947855804211
+          "combined_prob": 0.8436221374045803
         },
         {
           "week": 16,
@@ -2952,7 +2952,7 @@
           "date": "2026-12-27T21:25Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.447
+          "combined_prob": 0.4289715693147855
         },
         {
           "week": 17,
@@ -2962,7 +2962,7 @@
           "date": "2027-01-03T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.8029999999999999
+          "combined_prob": 0.7759999999999999
         },
         {
           "week": 18,
@@ -2972,13 +2972,13 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.929
+          "combined_prob": 0.9359999999999999
         }
       ],
-      "this_week_prob": 0.5680651433437411,
+      "this_week_prob": 0.8436221374045803,
       "best_future_week": 18,
-      "best_future_prob": 0.929,
-      "save_for_later": true
+      "best_future_prob": 0.9359999999999999,
+      "save_for_later": false
     },
     "LV": {
       "id": "13",
@@ -3116,9 +3116,9 @@
           "opponent_name": "Los Angeles Chargers",
           "is_home": true,
           "date": "2026-12-13T21:05Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.48278971888568445
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -3128,7 +3128,7 @@
           "date": "2026-12-20T21:25Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.26247982740981274
+          "combined_prob": 0.21910006733667708
         },
         {
           "week": 16,
@@ -3138,7 +3138,7 @@
           "date": "2026-12-27T21:05Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.45799999999999996
+          "combined_prob": 0.5010748709122202
         },
         {
           "week": 17,
@@ -3148,7 +3148,7 @@
           "date": "2027-01-03T21:05Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.531
+          "combined_prob": 0.507
         },
         {
           "week": 18,
@@ -3158,12 +3158,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.07
+          "combined_prob": 0.063
         }
       ],
-      "this_week_prob": 0.48278971888568445,
+      "this_week_prob": 0.21910006733667708,
       "best_future_week": 17,
-      "best_future_prob": 0.531,
+      "best_future_prob": 0.507,
       "save_for_later": false
     },
     "LAC": {
@@ -3302,9 +3302,9 @@
           "opponent_name": "Las Vegas Raiders",
           "is_home": false,
           "date": "2026-12-13T21:05Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.5157102811143156
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -3314,7 +3314,7 @@
           "date": "2026-12-18T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.13033490664988462
+          "combined_prob": 0.15208715117795357
         },
         {
           "week": 16,
@@ -3324,7 +3324,7 @@
           "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.675
+          "combined_prob": 0.6432833435853548
         },
         {
           "week": 17,
@@ -3334,7 +3334,7 @@
           "date": "2027-01-03T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.195
+          "combined_prob": 0.222
         },
         {
           "week": 18,
@@ -3344,12 +3344,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.243
+          "combined_prob": 0.258
         }
       ],
-      "this_week_prob": 0.5157102811143156,
+      "this_week_prob": 0.15208715117795357,
       "best_future_week": 16,
-      "best_future_prob": 0.675,
+      "best_future_prob": 0.6432833435853548,
       "save_for_later": false
     },
     "LAR": {
@@ -3488,9 +3488,9 @@
           "opponent_name": "San Francisco 49ers",
           "is_home": false,
           "date": "2026-12-13T21:25Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.3256969549448677
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -3500,7 +3500,7 @@
           "date": "2026-12-20T21:25Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.698990819449167
+          "combined_prob": 0.6575512382912754
         },
         {
           "week": 16,
@@ -3510,7 +3510,7 @@
           "date": "2026-12-26T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.505
+          "combined_prob": 0.38907053056060725
         },
         {
           "week": 17,
@@ -3520,7 +3520,7 @@
           "date": "2027-01-03T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.637
+          "combined_prob": 0.609
         },
         {
           "week": 18,
@@ -3530,12 +3530,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.593
+          "combined_prob": 0.547
         }
       ],
-      "this_week_prob": 0.3256969549448677,
-      "best_future_week": 15,
-      "best_future_prob": 0.698990819449167,
+      "this_week_prob": 0.6575512382912754,
+      "best_future_week": 17,
+      "best_future_prob": 0.609,
       "save_for_later": false
     },
     "MIA": {
@@ -3674,9 +3674,9 @@
           "opponent_name": "Chicago Bears",
           "is_home": true,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.10938345864661653
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -3686,7 +3686,7 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.11407133818411895
+          "combined_prob": 0.13255955678670361
         },
         {
           "week": 16,
@@ -3696,7 +3696,7 @@
           "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.322
+          "combined_prob": 0.3557166564146452
         },
         {
           "week": 17,
@@ -3706,7 +3706,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.1
+          "combined_prob": 0.114
         },
         {
           "week": 18,
@@ -3716,12 +3716,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.214
+          "combined_prob": 0.233
         }
       ],
-      "this_week_prob": 0.10938345864661653,
+      "this_week_prob": 0.13255955678670361,
       "best_future_week": 16,
-      "best_future_prob": 0.322,
+      "best_future_prob": 0.3557166564146452,
       "save_for_later": false
     },
     "MIN": {
@@ -3860,9 +3860,9 @@
           "opponent_name": "New England Patriots",
           "is_home": false,
           "date": "2026-12-11T01:15Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.68120946219167
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -3872,17 +3872,17 @@
           "date": "2026-12-21T01:20Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.5337460317460317
+          "combined_prob": 0.5765985703869014
         },
         {
           "week": 16,
           "opponent_abbr": "WSH",
           "opponent_name": "Washington Commanders",
           "is_home": true,
-          "date": "2026-12-27T05:00Z",
+          "date": "2026-12-27T01:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.72
+          "combined_prob": 0.7047267525035765
         },
         {
           "week": 17,
@@ -3892,7 +3892,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.727
+          "combined_prob": 0.6990000000000001
         },
         {
           "week": 18,
@@ -3902,13 +3902,13 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.47
+          "combined_prob": 0.474
         }
       ],
-      "this_week_prob": 0.68120946219167,
-      "best_future_week": 17,
-      "best_future_prob": 0.727,
-      "save_for_later": false
+      "this_week_prob": 0.5765985703869014,
+      "best_future_week": 16,
+      "best_future_prob": 0.7047267525035765,
+      "save_for_later": true
     },
     "NE": {
       "id": "17",
@@ -4046,9 +4046,9 @@
           "opponent_name": "Minnesota Vikings",
           "is_home": true,
           "date": "2026-12-11T01:15Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.31729053780832994
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -4058,7 +4058,7 @@
           "date": "2026-12-22T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.1637052144195789
+          "combined_prob": 0.15587786259541986
         },
         {
           "week": 16,
@@ -4068,7 +4068,7 @@
           "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.547
+          "combined_prob": 0.4904118259963532
         },
         {
           "week": 17,
@@ -4078,7 +4078,7 @@
           "date": "2027-01-03T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.37200000000000005
+          "combined_prob": 0.38299999999999995
         },
         {
           "week": 18,
@@ -4088,12 +4088,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.784
+          "combined_prob": 0.765
         }
       ],
-      "this_week_prob": 0.31729053780832994,
+      "this_week_prob": 0.15587786259541986,
       "best_future_week": 18,
-      "best_future_prob": 0.784,
+      "best_future_prob": 0.765,
       "save_for_later": false
     },
     "NO": {
@@ -4232,9 +4232,9 @@
           "opponent_name": "Carolina Panthers",
           "is_home": false,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.29965841439332996
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -4244,7 +4244,7 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.2635333436885161
+          "combined_prob": 0.23784969472380038
         },
         {
           "week": 16,
@@ -4254,7 +4254,7 @@
           "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.7140000000000001
+          "combined_prob": 0.6690304989341396
         },
         {
           "week": 17,
@@ -4264,7 +4264,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.467
+          "combined_prob": 0.562
         },
         {
           "week": 18,
@@ -4274,12 +4274,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.29600000000000004
+          "combined_prob": 0.305
         }
       ],
-      "this_week_prob": 0.29965841439332996,
+      "this_week_prob": 0.23784969472380038,
       "best_future_week": 16,
-      "best_future_prob": 0.7140000000000001,
+      "best_future_prob": 0.6690304989341396,
       "save_for_later": false
     },
     "NYG": {
@@ -4418,9 +4418,9 @@
           "opponent_name": "Seattle Seahawks",
           "is_home": false,
           "date": "2026-12-13T21:25Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.2317788984950368
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -4430,7 +4430,7 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.6370748709122203
+          "combined_prob": 0.5946386984859457
         },
         {
           "week": 16,
@@ -4440,7 +4440,7 @@
           "date": "2026-12-29T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.244
+          "combined_prob": 0.2632055214723926
         },
         {
           "week": 17,
@@ -4450,7 +4450,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.324
+          "combined_prob": 0.299
         },
         {
           "week": 18,
@@ -4460,13 +4460,13 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.662
+          "combined_prob": 0.746
         }
       ],
-      "this_week_prob": 0.2317788984950368,
+      "this_week_prob": 0.5946386984859457,
       "best_future_week": 18,
-      "best_future_prob": 0.662,
-      "save_for_later": false
+      "best_future_prob": 0.746,
+      "save_for_later": true
     },
     "NYJ": {
       "id": "20",
@@ -4604,9 +4604,9 @@
           "opponent_name": "Denver Broncos",
           "is_home": true,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.3566557667766047
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -4616,7 +4616,7 @@
           "date": "2026-12-20T21:05Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.6095304989341396
+          "combined_prob": 0.6346388166519805
         },
         {
           "week": 16,
@@ -4626,7 +4626,7 @@
           "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.449
+          "combined_prob": 0.5075881740036468
         },
         {
           "week": 17,
@@ -4636,7 +4636,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.271
+          "combined_prob": 0.299
         },
         {
           "week": 18,
@@ -4646,12 +4646,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.14
+          "combined_prob": 0.138
         }
       ],
-      "this_week_prob": 0.3566557667766047,
-      "best_future_week": 15,
-      "best_future_prob": 0.6095304989341396,
+      "this_week_prob": 0.6346388166519805,
+      "best_future_week": 16,
+      "best_future_prob": 0.5075881740036468,
       "save_for_later": false
     },
     "PHI": {
@@ -4790,9 +4790,9 @@
           "opponent_name": "Indianapolis Colts",
           "is_home": true,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.5168254060641336
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -4802,7 +4802,7 @@
           "date": "2026-12-19T22:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.20576874589838526
+          "combined_prob": 0.14196671167186556
         },
         {
           "week": 16,
@@ -4812,7 +4812,7 @@
           "date": "2026-12-25T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.254
+          "combined_prob": 0.2258399973299513
         },
         {
           "week": 17,
@@ -4822,7 +4822,7 @@
           "date": "2027-01-04T01:20Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.076
+          "combined_prob": 0.037000000000000005
         },
         {
           "week": 18,
@@ -4832,12 +4832,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.335
+          "combined_prob": 0.252
         }
       ],
-      "this_week_prob": 0.5168254060641336,
+      "this_week_prob": 0.14196671167186556,
       "best_future_week": 18,
-      "best_future_prob": 0.335,
+      "best_future_prob": 0.252,
       "save_for_later": false
     },
     "PIT": {
@@ -4976,9 +4976,9 @@
           "opponent_name": "Jacksonville Jaguars",
           "is_home": false,
           "date": "2026-12-15T01:15Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.3057489422511138
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -4988,17 +4988,17 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.6464637987155802
+          "combined_prob": 0.6160881740036468
         },
         {
           "week": 16,
           "opponent_abbr": "CAR",
           "opponent_name": "Carolina Panthers",
           "is_home": true,
-          "date": "2026-12-27T05:00Z",
+          "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.649
+          "combined_prob": 0.5673734258292111
         },
         {
           "week": 17,
@@ -5008,7 +5008,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.748
+          "combined_prob": 0.672
         },
         {
           "week": 18,
@@ -5018,12 +5018,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.644
+          "combined_prob": 0.5760000000000001
         }
       ],
-      "this_week_prob": 0.3057489422511138,
+      "this_week_prob": 0.6160881740036468,
       "best_future_week": 17,
-      "best_future_prob": 0.748,
+      "best_future_prob": 0.672,
       "save_for_later": false
     },
     "SF": {
@@ -5162,9 +5162,9 @@
           "opponent_name": "Los Angeles Rams",
           "is_home": true,
           "date": "2026-12-13T21:25Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.6733030450551323
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -5174,7 +5174,7 @@
           "date": "2026-12-18T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.8691650933501154
+          "combined_prob": 0.8474128488220464
         },
         {
           "week": 16,
@@ -5184,7 +5184,7 @@
           "date": "2026-12-27T21:25Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.55
+          "combined_prob": 0.5695284306852146
         },
         {
           "week": 17,
@@ -5194,7 +5194,7 @@
           "date": "2027-01-04T01:20Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.924
+          "combined_prob": 0.963
         },
         {
           "week": 18,
@@ -5204,13 +5204,13 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.9520000000000001
+          "combined_prob": 0.956
         }
       ],
-      "this_week_prob": 0.6733030450551323,
-      "best_future_week": 18,
-      "best_future_prob": 0.9520000000000001,
-      "save_for_later": true
+      "this_week_prob": 0.8474128488220464,
+      "best_future_week": 17,
+      "best_future_prob": 0.963,
+      "save_for_later": false
     },
     "SEA": {
       "id": "26",
@@ -5348,9 +5348,9 @@
           "opponent_name": "New York Giants",
           "is_home": true,
           "date": "2026-12-13T21:25Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.7672211015049631
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -5360,7 +5360,7 @@
           "date": "2026-12-19T22:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.7932312541016147
+          "combined_prob": 0.8575332883281345
         },
         {
           "week": 16,
@@ -5370,7 +5370,7 @@
           "date": "2026-12-26T01:15Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.491
+          "combined_prob": 0.6089294694393927
         },
         {
           "week": 17,
@@ -5380,7 +5380,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.6609999999999999
+          "combined_prob": 0.669
         },
         {
           "week": 18,
@@ -5390,12 +5390,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.40399999999999997
+          "combined_prob": 0.45
         }
       ],
-      "this_week_prob": 0.7672211015049631,
-      "best_future_week": 15,
-      "best_future_prob": 0.7932312541016147,
+      "this_week_prob": 0.8575332883281345,
+      "best_future_week": 17,
+      "best_future_prob": 0.669,
       "save_for_later": false
     },
     "TB": {
@@ -5534,9 +5534,9 @@
           "opponent_name": "Baltimore Ravens",
           "is_home": false,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.5275384181417975
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -5546,17 +5546,17 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.7354666563114839
+          "combined_prob": 0.7616503052761996
         },
         {
           "week": 16,
           "opponent_abbr": "ATL",
           "opponent_name": "Atlanta Falcons",
           "is_home": false,
-          "date": "2026-12-27T05:00Z",
+          "date": "2026-12-27T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.742
+          "combined_prob": 0.7094168852128303
         },
         {
           "week": 17,
@@ -5566,7 +5566,7 @@
           "date": "2027-01-03T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.36
+          "combined_prob": 0.38799999999999996
         },
         {
           "week": 18,
@@ -5576,12 +5576,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.701
+          "combined_prob": 0.6920000000000001
         }
       ],
-      "this_week_prob": 0.5275384181417975,
+      "this_week_prob": 0.7616503052761996,
       "best_future_week": 16,
-      "best_future_prob": 0.742,
+      "best_future_prob": 0.7094168852128303,
       "save_for_later": false
     },
     "TEN": {
@@ -5720,9 +5720,9 @@
           "opponent_name": "Detroit Lions",
           "is_home": false,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.16426193347254492
+          "completed": true,
+          "won": false,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -5732,7 +5732,7 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.5083972853998533
+          "combined_prob": 0.463342175066313
         },
         {
           "week": 16,
@@ -5742,7 +5742,7 @@
           "date": "2026-12-27T21:05Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.539
+          "combined_prob": 0.49742512908777964
         },
         {
           "week": 17,
@@ -5752,7 +5752,7 @@
           "date": "2027-01-03T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.25
+          "combined_prob": 0.325
         },
         {
           "week": 18,
@@ -5762,12 +5762,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.175
+          "combined_prob": 0.18600000000000003
         }
       ],
-      "this_week_prob": 0.16426193347254492,
+      "this_week_prob": 0.463342175066313,
       "best_future_week": 16,
-      "best_future_prob": 0.539,
+      "best_future_prob": 0.49742512908777964,
       "save_for_later": false
     },
     "WSH": {
@@ -5906,9 +5906,9 @@
           "opponent_name": "Houston Texans",
           "is_home": true,
           "date": "2026-12-13T18:00Z",
-          "completed": false,
-          "won": null,
-          "combined_prob": 0.3893443757645998
+          "completed": true,
+          "won": true,
+          "combined_prob": null
         },
         {
           "week": 15,
@@ -5918,17 +5918,17 @@
           "date": "2026-12-20T18:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.6957558428880424
+          "combined_prob": 0.7293704018947524
         },
         {
           "week": 16,
           "opponent_abbr": "MIN",
           "opponent_name": "Minnesota Vikings",
           "is_home": false,
-          "date": "2026-12-27T05:00Z",
+          "date": "2026-12-27T01:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.27699999999999997
+          "combined_prob": 0.2942732474964235
         },
         {
           "week": 17,
@@ -5938,7 +5938,7 @@
           "date": "2027-01-03T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.213
+          "combined_prob": 0.198
         },
         {
           "week": 18,
@@ -5948,12 +5948,12 @@
           "date": "2027-01-10T05:00Z",
           "completed": false,
           "won": null,
-          "combined_prob": 0.419
+          "combined_prob": 0.431
         }
       ],
-      "this_week_prob": 0.3893443757645998,
-      "best_future_week": 15,
-      "best_future_prob": 0.6957558428880424,
+      "this_week_prob": 0.7293704018947524,
+      "best_future_week": 18,
+      "best_future_prob": 0.431,
       "save_for_later": false
     }
   }
