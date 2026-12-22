@@ -1,76 +1,15 @@
 {
-  "generated_at": "2026-12-21T21:32:28.830989+00:00",
+  "generated_at": "2026-12-22T19:50:39.908544+00:00",
   "week_number": 15,
   "season_type": "reg",
   "season_type_num": 2,
   "season_year": 2026,
   "games": [
     {
-      "event_id": "401873139",
-      "date": "2026-12-22T01:15Z",
-      "status": "12/21 - 8:15 PM EST",
-      "book": "DraftKings",
-      "spread_details": "KC -10.5",
-      "home": {
-        "id": "12",
-        "name": "Kansas City Chiefs",
-        "abbr": "KC",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-        "model_prob": 0.855,
-        "market_prob": 0.8274787942684622,
-        "moneyline": -620,
-        "combined_prob": 0.8412393971342311,
-        "key_injuries": [
-          {
-            "name": "L'Jarius Sneed",
-            "position": "CB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Jaylon Moore",
-            "position": "OT",
-            "status": "Questionable"
-          },
-          {
-            "name": "Bryson Eason",
-            "position": "DT",
-            "status": "Questionable"
-          },
-          {
-            "name": "Jeffrey Bassa",
-            "position": "LB",
-            "status": "Questionable"
-          }
-        ]
-      },
-      "away": {
-        "id": "17",
-        "name": "New England Patriots",
-        "abbr": "NE",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-        "model_prob": 0.14400000000000002,
-        "market_prob": 0.1725212057315378,
-        "moneyline": 457,
-        "combined_prob": 0.15826060286576893,
-        "key_injuries": [
-          {
-            "name": "Tommy DeVito",
-            "position": "QB",
-            "status": "Questionable"
-          },
-          {
-            "name": "DeMario Douglas",
-            "position": "WR",
-            "status": "Questionable"
-          }
-        ]
-      }
-    },
-    {
       "event_id": "401873124",
       "date": "2026-12-18T01:15Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "SF -9.5",
       "home": {
         "id": "24",
@@ -83,19 +22,19 @@
         "combined_prob": 0.18626868400603377,
         "key_injuries": [
           {
+            "name": "Kimani Vidal",
+            "position": "RB",
+            "status": "Doubtful"
+          },
+          {
             "name": "Tre' Harris",
             "position": "WR",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Daiyan Henley",
             "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Kimani Vidal",
-            "position": "RB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Donte Jackson",
@@ -122,7 +61,7 @@
           {
             "name": "Deommodore Lenoir",
             "position": "CB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Deebo Samuel Sr.",
@@ -141,7 +80,7 @@
       "event_id": "401873125",
       "date": "2026-12-19T22:00Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "SEA -11.5",
       "home": {
         "id": "21",
@@ -156,27 +95,27 @@
           {
             "name": "Riq Woolen",
             "position": "CB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Kelee Ringo",
             "position": "CB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Dallas Goedert",
             "position": "TE",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Darius Cooper",
             "position": "WR",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
-            "name": "Joe Milton III",
-            "position": "QB",
-            "status": "Doubtful"
+            "name": "Eli Stowers",
+            "position": "TE",
+            "status": "Questionable"
           }
         ]
       },
@@ -191,29 +130,19 @@
         "combined_prob": 0.8381474103585658,
         "key_injuries": [
           {
-            "name": "Ty Okada",
-            "position": "S",
-            "status": "Out"
-          },
-          {
             "name": "Nehemiah Pritchett",
             "position": "CB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "DeMarcus Lawrence",
             "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "name": "Ty Okada",
+            "position": "S",
             "status": "Out"
-          },
-          {
-            "name": "Tyrice Knight",
-            "position": "LB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Josh Jobe",
-            "position": "CB",
-            "status": "Questionable"
           }
         ]
       }
@@ -222,7 +151,7 @@
       "event_id": "401873126",
       "date": "2026-12-20T01:20Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "BUF -3.5",
       "home": {
         "id": "2",
@@ -237,12 +166,12 @@
           {
             "name": "Greg Rousseau",
             "position": "LB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Keleki Latu",
             "position": "TE",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Landon Jackson",
@@ -262,29 +191,29 @@
         "combined_prob": 0.3798184413975163,
         "key_injuries": [
           {
-            "name": "Kyler Gordon",
-            "position": "CB",
-            "status": "Doubtful"
+            "name": "Colston Loveland",
+            "position": "TE",
+            "status": "Questionable"
           },
           {
             "name": "Clark Phillips III",
             "position": "CB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Cam Lewis",
             "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Colston Loveland",
-            "position": "TE",
-            "status": "Out"
+            "status": "Doubtful"
           },
           {
             "name": "Austin Booker",
             "position": "DE",
-            "status": "Out"
+            "status": "Questionable"
+          },
+          {
+            "name": "Kyler Gordon",
+            "position": "CB",
+            "status": "Doubtful"
           }
         ]
       }
@@ -293,7 +222,7 @@
       "event_id": "401873133",
       "date": "2026-12-20T18:00Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "GB -13.5",
       "home": {
         "id": "9",
@@ -308,17 +237,17 @@
           {
             "name": "Brandon Cisse",
             "position": "CB",
-            "status": "Out"
+            "status": "Doubtful"
+          },
+          {
+            "name": "Aaron Banks",
+            "position": "G",
+            "status": "Questionable"
           },
           {
             "name": "Josh Jacobs",
             "position": "RB",
             "status": "Questionable"
-          },
-          {
-            "name": "Aaron Banks",
-            "position": "G",
-            "status": "Out"
           }
         ]
       },
@@ -333,28 +262,28 @@
         "combined_prob": 0.12016293279022404,
         "key_injuries": [
           {
-            "name": "Jalen Reagor",
-            "position": "WR",
+            "name": "Dante Trader Jr.",
+            "position": "S",
             "status": "Questionable"
           },
           {
-            "name": "Dante Trader Jr.",
-            "position": "S",
-            "status": "Out"
-          },
-          {
             "name": "Ollie Gordon II",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "name": "Jaylen Wright",
             "position": "RB",
             "status": "Questionable"
           },
           {
             "name": "Jonah Savaiinaea",
             "position": "G",
+            "status": "Questionable"
+          },
+          {
+            "name": "Jalen Reagor",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "name": "Jaylen Wright",
+            "position": "RB",
             "status": "Questionable"
           }
         ]
@@ -364,7 +293,7 @@
       "event_id": "401873131",
       "date": "2026-12-20T18:00Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "TEN -2.5",
       "home": {
         "id": "10",
@@ -379,7 +308,7 @@
           {
             "name": "Truman Jones",
             "position": "DE",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Carnell Tate",
@@ -404,28 +333,13 @@
         "combined_prob": 0.44471965773474437,
         "key_injuries": [
           {
-            "name": "Grover Stewart",
-            "position": "DT",
-            "status": "Doubtful"
-          },
-          {
-            "name": "CJ Allen",
-            "position": "LB",
-            "status": "Doubtful"
+            "name": "Drew Ogletree",
+            "position": "TE",
+            "status": "Questionable"
           },
           {
             "name": "Arden Key",
             "position": "DE",
-            "status": "Out"
-          },
-          {
-            "name": "Drew Ogletree",
-            "position": "TE",
-            "status": "Out"
-          },
-          {
-            "name": "Justin Walley",
-            "position": "CB",
             "status": "Questionable"
           }
         ]
@@ -435,7 +349,7 @@
       "event_id": "401873130",
       "date": "2026-12-20T18:00Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "NYG -2.5",
       "home": {
         "id": "19",
@@ -448,14 +362,19 @@
         "combined_prob": 0.5579231637164049,
         "key_injuries": [
           {
+            "name": "Paulson Adebo",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
             "name": "Francis Mauigoa",
             "position": "OT",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Darnell Mooney",
             "position": "WR",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Jon Runyan",
@@ -480,6 +399,21 @@
         "combined_prob": 0.44207683628359506,
         "key_injuries": [
           {
+            "name": "Mike Hall Jr.",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "name": "Quinshon Judkins",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
+            "name": "Tytus Howard",
+            "position": "OT",
+            "status": "Questionable"
+          },
+          {
             "name": "Tyson Campbell",
             "position": "CB",
             "status": "Questionable"
@@ -487,21 +421,6 @@
           {
             "name": "Quincy Williams",
             "position": "LB",
-            "status": "Questionable"
-          },
-          {
-            "name": "Quinshon Judkins",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "name": "Mike Hall Jr.",
-            "position": "DT",
-            "status": "Out"
-          },
-          {
-            "name": "Tytus Howard",
-            "position": "OT",
             "status": "Questionable"
           }
         ]
@@ -511,7 +430,7 @@
       "event_id": "401873128",
       "date": "2026-12-20T18:00Z",
       "status": "Final/OT",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "PIT -2.5",
       "home": {
         "id": "23",
@@ -524,9 +443,19 @@
         "combined_prob": 0.5571763480072937,
         "key_injuries": [
           {
-            "name": "Mason Rudolph",
-            "position": "QB",
-            "status": "Out"
+            "name": "Jack Sawyer",
+            "position": "LB",
+            "status": "Questionable"
+          },
+          {
+            "name": "Sean Murphy-Bunting",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "name": "Chris Boswell",
+            "position": "PK",
+            "status": "Questionable"
           },
           {
             "name": "Keeanu Benton",
@@ -534,18 +463,8 @@
             "status": "Questionable"
           },
           {
-            "name": "Jack Sawyer",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
-            "name": "Sean Murphy-Bunting",
-            "position": "CB",
-            "status": "Out"
-          },
-          {
-            "name": "Chris Boswell",
-            "position": "PK",
+            "name": "Mason Rudolph",
+            "position": "QB",
             "status": "Out"
           }
         ]
@@ -563,17 +482,22 @@
           {
             "name": "Nate Wiggins",
             "position": "CB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Keyon Martin",
             "position": "CB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Roger Rosengarten",
             "position": "OT",
             "status": "Questionable"
+          },
+          {
+            "name": "Rashod Bateman",
+            "position": "WR",
+            "status": "Out"
           }
         ]
       }
@@ -582,7 +506,7 @@
       "event_id": "401873134",
       "date": "2026-12-20T18:00Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "TB -6.5",
       "home": {
         "id": "27",
@@ -595,6 +519,21 @@
         "combined_prob": 0.7245478106300121,
         "key_injuries": [
           {
+            "name": "Antoine Winfield Jr.",
+            "position": "S",
+            "status": "Questionable"
+          },
+          {
+            "name": "Justin Skule",
+            "position": "OT",
+            "status": "Questionable"
+          },
+          {
+            "name": "Bucky Irving",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
             "name": "Tristan Wirfs",
             "position": "OT",
             "status": "Questionable"
@@ -602,21 +541,6 @@
           {
             "name": "Kameron Johnson",
             "position": "WR",
-            "status": "Out"
-          },
-          {
-            "name": "Bucky Irving",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "name": "Antoine Winfield Jr.",
-            "position": "S",
-            "status": "Out"
-          },
-          {
-            "name": "Justin Skule",
-            "position": "OT",
             "status": "Out"
           }
         ]
@@ -632,23 +556,23 @@
         "combined_prob": 0.27545218936998794,
         "key_injuries": [
           {
-            "name": "Tyler Shough",
-            "position": "QB",
-            "status": "Out"
-          },
-          {
             "name": "Pete Werner",
             "position": "LB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Barion Brown",
             "position": "WR",
-            "status": "Out"
+            "status": "Doubtful"
           },
           {
             "name": "Martin Emerson Jr.",
             "position": "CB",
+            "status": "Questionable"
+          },
+          {
+            "name": "Tyler Shough",
+            "position": "QB",
             "status": "Out"
           },
           {
@@ -663,7 +587,7 @@
       "event_id": "401873127",
       "date": "2026-12-20T18:00Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "WSH -5.5",
       "home": {
         "id": "28",
@@ -676,9 +600,9 @@
         "combined_prob": 0.7247079672355135,
         "key_injuries": [
           {
-            "name": "Treylon Burks",
-            "position": "WR",
-            "status": "Doubtful"
+            "name": "Charles Omenihu",
+            "position": "DE",
+            "status": "Questionable"
           },
           {
             "name": "Quan Martin",
@@ -686,14 +610,9 @@
             "status": "Doubtful"
           },
           {
-            "name": "Drew Stevens",
-            "position": "PK",
-            "status": "Out"
-          },
-          {
-            "name": "Charles Omenihu",
-            "position": "DE",
-            "status": "Out"
+            "name": "Treylon Burks",
+            "position": "WR",
+            "status": "Doubtful"
           }
         ]
       },
@@ -708,6 +627,11 @@
         "combined_prob": 0.27529203276448666,
         "key_injuries": [
           {
+            "name": "Billy Bowman Jr.",
+            "position": "CB",
+            "status": "Questionable"
+          },
+          {
             "name": "Drake London",
             "position": "WR",
             "status": "Questionable"
@@ -716,11 +640,6 @@
             "name": "Bijan Robinson",
             "position": "RB",
             "status": "Questionable"
-          },
-          {
-            "name": "Billy Bowman Jr.",
-            "position": "CB",
-            "status": "Out"
           }
         ]
       }
@@ -729,7 +648,7 @@
       "event_id": "401873129",
       "date": "2026-12-20T18:00Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "CIN -3.5",
       "home": {
         "id": "29",
@@ -744,17 +663,17 @@
           {
             "name": "Darren Waller",
             "position": "TE",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Devin Lloyd",
             "position": "LB",
-            "status": "Out"
+            "status": "Doubtful"
           },
           {
             "name": "Patrick Jones II",
             "position": "LB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Ikem Ekwonu",
@@ -774,6 +693,21 @@
         "combined_prob": 0.6278746362442379,
         "key_injuries": [
           {
+            "name": "Cedric Johnson",
+            "position": "DE",
+            "status": "Out"
+          },
+          {
+            "name": "Joe Burrow",
+            "position": "QB",
+            "status": "Questionable"
+          },
+          {
+            "name": "Swayze Bozeman",
+            "position": "LB",
+            "status": "Out"
+          },
+          {
             "name": "Chase Brown",
             "position": "RB",
             "status": "Questionable"
@@ -781,11 +715,6 @@
           {
             "name": "Jordan Battle",
             "position": "S",
-            "status": "Questionable"
-          },
-          {
-            "name": "Swayze Bozeman",
-            "position": "LB",
             "status": "Questionable"
           }
         ]
@@ -795,7 +724,7 @@
       "event_id": "401873132",
       "date": "2026-12-20T18:00Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "HOU -3.5",
       "home": {
         "id": "34",
@@ -808,29 +737,29 @@
         "combined_prob": 0.6274448928904066,
         "key_injuries": [
           {
-            "name": "Dominique Robinson",
+            "name": "Logan Hall",
             "position": "DE",
-            "status": "Out"
-          },
-          {
-            "name": "Marlin Klein",
-            "position": "TE",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Ed Ingram",
             "position": "G",
-            "status": "Out"
-          },
-          {
-            "name": "Henry To'oTo'o",
-            "position": "LB",
             "status": "Questionable"
           },
           {
-            "name": "Logan Hall",
-            "position": "DE",
-            "status": "Out"
+            "name": "Marlin Klein",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "name": "Xavier Hutchinson",
+            "position": "WR",
+            "status": "Questionable"
+          },
+          {
+            "name": "Tank Dell",
+            "position": "WR",
+            "status": "Questionable"
           }
         ]
       },
@@ -847,17 +776,17 @@
           {
             "name": "Trevor Lawrence",
             "position": "QB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Jalen McLeod",
             "position": "LB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Kaevon Merriweather",
             "position": "S",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Cole Van Lanen",
@@ -876,7 +805,7 @@
       "event_id": "401873135",
       "date": "2026-12-20T21:05Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "NYJ -4.5",
       "home": {
         "id": "22",
@@ -889,29 +818,29 @@
         "combined_prob": 0.3409237102791715,
         "key_injuries": [
           {
-            "name": "Kedon Slovis",
-            "position": "QB",
+            "name": "Wydett Williams Jr.",
+            "position": "S",
             "status": "Questionable"
           },
           {
-            "name": "Isaac Seumalo",
-            "position": "G",
-            "status": "Questionable"
-          },
-          {
-            "name": "Karson Sharar",
-            "position": "LB",
+            "name": "Teagan Quitoriano",
+            "position": "TE",
             "status": "Questionable"
           },
           {
             "name": "L.J. Collier",
             "position": "DE",
-            "status": "Questionable"
+            "status": "Out"
           },
           {
             "name": "Jayden Williams",
             "position": "OT",
-            "status": "Questionable"
+            "status": "Out"
+          },
+          {
+            "name": "Hjalte Froholdt",
+            "position": "C",
+            "status": "Out"
           }
         ]
       },
@@ -942,7 +871,7 @@
       "event_id": "401873137",
       "date": "2026-12-20T21:25Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "DEN -6.5",
       "home": {
         "id": "13",
@@ -955,24 +884,24 @@
         "combined_prob": 0.2842722051401056,
         "key_injuries": [
           {
-            "name": "Maxx Crosby",
-            "position": "DE",
-            "status": "Questionable"
-          },
-          {
             "name": "Darrell Luter Jr.",
             "position": "CB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "JJ Pegues",
             "position": "DT",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Jack Bech",
             "position": "WR",
-            "status": "Out"
+            "status": "Questionable"
+          },
+          {
+            "name": "Maxx Crosby",
+            "position": "DE",
+            "status": "Questionable"
           },
           {
             "name": "Bryce Cabeldue",
@@ -994,7 +923,7 @@
           {
             "name": "Jonathon Cooper",
             "position": "LB",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
             "name": "Alex Singleton",
@@ -1013,7 +942,7 @@
       "event_id": "401873136",
       "date": "2026-12-20T21:25Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "LAR -3.5",
       "home": {
         "id": "14",
@@ -1026,14 +955,14 @@
         "combined_prob": 0.6579518111289748,
         "key_injuries": [
           {
-            "name": "Omar Speights",
-            "position": "LB",
-            "status": "Out"
-          },
-          {
             "name": "Josh Wallace",
             "position": "CB",
-            "status": "Out"
+            "status": "Questionable"
+          },
+          {
+            "name": "Omar Speights",
+            "position": "LB",
+            "status": "Doubtful"
           }
         ]
       },
@@ -1048,14 +977,19 @@
         "combined_prob": 0.3420481888710252,
         "key_injuries": [
           {
-            "name": "Cobie Durant",
+            "name": "Jake Ferguson",
+            "position": "TE",
+            "status": "Questionable"
+          },
+          {
+            "name": "Shavon Revel Jr.",
             "position": "CB",
             "status": "Questionable"
           },
           {
-            "name": "Jake Ferguson",
-            "position": "TE",
-            "status": "Out"
+            "name": "Cobie Durant",
+            "position": "CB",
+            "status": "Questionable"
           }
         ]
       }
@@ -1064,7 +998,7 @@
       "event_id": "401873138",
       "date": "2026-12-21T01:20Z",
       "status": "Final",
-      "book": "DraftKings",
+      "book": "Draft Kings",
       "spread_details": "MIN -3.5",
       "home": {
         "id": "16",
@@ -1077,6 +1011,11 @@
         "combined_prob": 0.609708848498661,
         "key_injuries": [
           {
+            "name": "Carson Wentz",
+            "position": "QB",
+            "status": "Questionable"
+          },
+          {
             "name": "Kyle Van Noy",
             "position": "LB",
             "status": "Doubtful"
@@ -1085,11 +1024,6 @@
             "name": "James Pierre",
             "position": "CB",
             "status": "Questionable"
-          },
-          {
-            "name": "Carson Wentz",
-            "position": "QB",
-            "status": "Out"
           }
         ]
       },
@@ -1104,28 +1038,89 @@
         "combined_prob": 0.390291151501339,
         "key_injuries": [
           {
+            "name": "Isiah Pacheco",
+            "position": "RB",
+            "status": "Questionable"
+          },
+          {
             "name": "Amon-Ra St. Brown",
             "position": "WR",
             "status": "Questionable"
           },
           {
-            "name": "Sione Vaki",
-            "position": "RB",
-            "status": "Out"
-          },
-          {
-            "name": "Isiah Pacheco",
-            "position": "RB",
-            "status": "Out"
+            "name": "Ennis Rakestraw Jr.",
+            "position": "CB",
+            "status": "Questionable"
           },
           {
             "name": "Tyler Lacy",
             "position": "DT",
-            "status": "Out"
+            "status": "Questionable"
           },
           {
-            "name": "Blake Miller",
+            "name": "DeAndre Carter",
+            "position": "WR",
+            "status": "Questionable"
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "401873139",
+      "date": "2026-12-22T01:15Z",
+      "status": "Final",
+      "book": "Draft Kings",
+      "spread_details": "KC -11.5",
+      "home": {
+        "id": "12",
+        "name": "Kansas City Chiefs",
+        "abbr": "KC",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+        "model_prob": null,
+        "market_prob": 0.8383754662246166,
+        "moneyline": -680,
+        "combined_prob": 0.8383754662246166,
+        "key_injuries": [
+          {
+            "name": "Jaylon Moore",
             "position": "OT",
+            "status": "Questionable"
+          },
+          {
+            "name": "Bryson Eason",
+            "position": "DT",
+            "status": "Questionable"
+          },
+          {
+            "name": "Felix Anudike-Uzomah",
+            "position": "DE",
+            "status": "Doubtful"
+          },
+          {
+            "name": "Omarr Norman-Lott",
+            "position": "DT",
+            "status": "Questionable"
+          }
+        ]
+      },
+      "away": {
+        "id": "17",
+        "name": "New England Patriots",
+        "abbr": "NE",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+        "model_prob": null,
+        "market_prob": 0.16162453377538333,
+        "moneyline": 495,
+        "combined_prob": 0.16162453377538333,
+        "key_injuries": [
+          {
+            "name": "Reggie Gilliam",
+            "position": "FB",
+            "status": "Questionable"
+          },
+          {
+            "name": "Drake Maye",
+            "position": "QB",
             "status": "Out"
           }
         ]
@@ -1148,43 +1143,43 @@
         {
           "name": "Brandon Cisse",
           "position": "CB",
-          "status": "Out"
+          "status": "Doubtful"
+        },
+        {
+          "name": "Aaron Banks",
+          "position": "G",
+          "status": "Questionable"
         },
         {
           "name": "Josh Jacobs",
           "position": "RB",
           "status": "Questionable"
-        },
-        {
-          "name": "Aaron Banks",
-          "position": "G",
-          "status": "Out"
         }
       ],
       "opponent_injuries": [
         {
-          "name": "Jalen Reagor",
-          "position": "WR",
+          "name": "Dante Trader Jr.",
+          "position": "S",
           "status": "Questionable"
         },
         {
-          "name": "Dante Trader Jr.",
-          "position": "S",
-          "status": "Out"
-        },
-        {
           "name": "Ollie Gordon II",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "name": "Jaylen Wright",
           "position": "RB",
           "status": "Questionable"
         },
         {
           "name": "Jonah Savaiinaea",
           "position": "G",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jalen Reagor",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jaylen Wright",
+          "position": "RB",
           "status": "Questionable"
         }
       ],
@@ -1197,16 +1192,11 @@
       "opponent": "New England Patriots",
       "opponent_abbr": "NE",
       "is_home": true,
-      "combined_prob": 0.8412393971342311,
-      "model_prob": 0.855,
-      "market_prob": 0.8274787942684622,
-      "moneyline": -620,
+      "combined_prob": 0.8383754662246166,
+      "model_prob": null,
+      "market_prob": 0.8383754662246166,
+      "moneyline": -680,
       "own_injuries": [
-        {
-          "name": "L'Jarius Sneed",
-          "position": "CB",
-          "status": "Questionable"
-        },
         {
           "name": "Jaylon Moore",
           "position": "OT",
@@ -1218,21 +1208,26 @@
           "status": "Questionable"
         },
         {
-          "name": "Jeffrey Bassa",
-          "position": "LB",
+          "name": "Felix Anudike-Uzomah",
+          "position": "DE",
+          "status": "Doubtful"
+        },
+        {
+          "name": "Omarr Norman-Lott",
+          "position": "DT",
           "status": "Questionable"
         }
       ],
       "opponent_injuries": [
         {
-          "name": "Tommy DeVito",
-          "position": "QB",
+          "name": "Reggie Gilliam",
+          "position": "FB",
           "status": "Questionable"
         },
         {
-          "name": "DeMario Douglas",
-          "position": "WR",
-          "status": "Questionable"
+          "name": "Drake Maye",
+          "position": "QB",
+          "status": "Out"
         }
       ],
       "game_date": "2026-12-22T01:15Z"
@@ -1250,56 +1245,46 @@
       "moneyline": -680,
       "own_injuries": [
         {
-          "name": "Ty Okada",
-          "position": "S",
-          "status": "Out"
-        },
-        {
           "name": "Nehemiah Pritchett",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "DeMarcus Lawrence",
           "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Ty Okada",
+          "position": "S",
           "status": "Out"
-        },
-        {
-          "name": "Tyrice Knight",
-          "position": "LB",
-          "status": "Questionable"
-        },
-        {
-          "name": "Josh Jobe",
-          "position": "CB",
-          "status": "Questionable"
         }
       ],
       "opponent_injuries": [
         {
           "name": "Riq Woolen",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Kelee Ringo",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Dallas Goedert",
           "position": "TE",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Darius Cooper",
           "position": "WR",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
-          "name": "Joe Milton III",
-          "position": "QB",
-          "status": "Doubtful"
+          "name": "Eli Stowers",
+          "position": "TE",
+          "status": "Questionable"
         }
       ],
       "game_date": "2026-12-19T22:00Z"
@@ -1319,7 +1304,7 @@
         {
           "name": "Deommodore Lenoir",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Deebo Samuel Sr.",
@@ -1334,19 +1319,19 @@
       ],
       "opponent_injuries": [
         {
+          "name": "Kimani Vidal",
+          "position": "RB",
+          "status": "Doubtful"
+        },
+        {
           "name": "Tre' Harris",
           "position": "WR",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Daiyan Henley",
           "position": "LB",
-          "status": "Out"
-        },
-        {
-          "name": "Kimani Vidal",
-          "position": "RB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Donte Jackson",
@@ -1374,9 +1359,9 @@
       "moneyline": -307,
       "own_injuries": [
         {
-          "name": "Treylon Burks",
-          "position": "WR",
-          "status": "Doubtful"
+          "name": "Charles Omenihu",
+          "position": "DE",
+          "status": "Questionable"
         },
         {
           "name": "Quan Martin",
@@ -1384,17 +1369,17 @@
           "status": "Doubtful"
         },
         {
-          "name": "Drew Stevens",
-          "position": "PK",
-          "status": "Out"
-        },
-        {
-          "name": "Charles Omenihu",
-          "position": "DE",
-          "status": "Out"
+          "name": "Treylon Burks",
+          "position": "WR",
+          "status": "Doubtful"
         }
       ],
       "opponent_injuries": [
+        {
+          "name": "Billy Bowman Jr.",
+          "position": "CB",
+          "status": "Questionable"
+        },
         {
           "name": "Drake London",
           "position": "WR",
@@ -1404,11 +1389,6 @@
           "name": "Bijan Robinson",
           "position": "RB",
           "status": "Questionable"
-        },
-        {
-          "name": "Billy Bowman Jr.",
-          "position": "CB",
-          "status": "Out"
         }
       ],
       "game_date": "2026-12-20T18:00Z"
@@ -1426,6 +1406,21 @@
       "moneyline": -306,
       "own_injuries": [
         {
+          "name": "Antoine Winfield Jr.",
+          "position": "S",
+          "status": "Questionable"
+        },
+        {
+          "name": "Justin Skule",
+          "position": "OT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Bucky Irving",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
           "name": "Tristan Wirfs",
           "position": "OT",
           "status": "Questionable"
@@ -1434,42 +1429,27 @@
           "name": "Kameron Johnson",
           "position": "WR",
           "status": "Out"
-        },
-        {
-          "name": "Bucky Irving",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "name": "Antoine Winfield Jr.",
-          "position": "S",
-          "status": "Out"
-        },
-        {
-          "name": "Justin Skule",
-          "position": "OT",
-          "status": "Out"
         }
       ],
       "opponent_injuries": [
         {
-          "name": "Tyler Shough",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
           "name": "Pete Werner",
           "position": "LB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Barion Brown",
           "position": "WR",
-          "status": "Out"
+          "status": "Doubtful"
         },
         {
           "name": "Martin Emerson Jr.",
           "position": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Tyler Shough",
+          "position": "QB",
           "status": "Out"
         },
         {
@@ -1495,7 +1475,7 @@
         {
           "name": "Jonathon Cooper",
           "position": "LB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Alex Singleton",
@@ -1510,24 +1490,24 @@
       ],
       "opponent_injuries": [
         {
-          "name": "Maxx Crosby",
-          "position": "DE",
-          "status": "Questionable"
-        },
-        {
           "name": "Darrell Luter Jr.",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "JJ Pegues",
           "position": "DT",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Jack Bech",
           "position": "WR",
-          "status": "Out"
+          "status": "Questionable"
+        },
+        {
+          "name": "Maxx Crosby",
+          "position": "DE",
+          "status": "Questionable"
         },
         {
           "name": "Bryce Cabeldue",
@@ -1562,29 +1542,29 @@
       ],
       "opponent_injuries": [
         {
-          "name": "Kedon Slovis",
-          "position": "QB",
+          "name": "Wydett Williams Jr.",
+          "position": "S",
           "status": "Questionable"
         },
         {
-          "name": "Isaac Seumalo",
-          "position": "G",
-          "status": "Questionable"
-        },
-        {
-          "name": "Karson Sharar",
-          "position": "LB",
+          "name": "Teagan Quitoriano",
+          "position": "TE",
           "status": "Questionable"
         },
         {
           "name": "L.J. Collier",
           "position": "DE",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "name": "Jayden Williams",
           "position": "OT",
-          "status": "Questionable"
+          "status": "Out"
+        },
+        {
+          "name": "Hjalte Froholdt",
+          "position": "C",
+          "status": "Out"
         }
       ],
       "game_date": "2026-12-20T21:05Z"
@@ -1602,26 +1582,31 @@
       "moneyline": -217,
       "own_injuries": [
         {
-          "name": "Omar Speights",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
           "name": "Josh Wallace",
-          "position": "CB",
-          "status": "Out"
-        }
-      ],
-      "opponent_injuries": [
-        {
-          "name": "Cobie Durant",
           "position": "CB",
           "status": "Questionable"
         },
         {
+          "name": "Omar Speights",
+          "position": "LB",
+          "status": "Doubtful"
+        }
+      ],
+      "opponent_injuries": [
+        {
           "name": "Jake Ferguson",
           "position": "TE",
-          "status": "Out"
+          "status": "Questionable"
+        },
+        {
+          "name": "Shavon Revel Jr.",
+          "position": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Cobie Durant",
+          "position": "CB",
+          "status": "Questionable"
         }
       ],
       "game_date": "2026-12-20T21:25Z"
@@ -1639,6 +1624,21 @@
       "moneyline": -189,
       "own_injuries": [
         {
+          "name": "Cedric Johnson",
+          "position": "DE",
+          "status": "Out"
+        },
+        {
+          "name": "Joe Burrow",
+          "position": "QB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Swayze Bozeman",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
           "name": "Chase Brown",
           "position": "RB",
           "status": "Questionable"
@@ -1647,28 +1647,23 @@
           "name": "Jordan Battle",
           "position": "S",
           "status": "Questionable"
-        },
-        {
-          "name": "Swayze Bozeman",
-          "position": "LB",
-          "status": "Questionable"
         }
       ],
       "opponent_injuries": [
         {
           "name": "Darren Waller",
           "position": "TE",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Devin Lloyd",
           "position": "LB",
-          "status": "Out"
+          "status": "Doubtful"
         },
         {
           "name": "Patrick Jones II",
           "position": "LB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Ikem Ekwonu",
@@ -1691,46 +1686,46 @@
       "moneyline": -188,
       "own_injuries": [
         {
-          "name": "Dominique Robinson",
+          "name": "Logan Hall",
           "position": "DE",
-          "status": "Out"
-        },
-        {
-          "name": "Marlin Klein",
-          "position": "TE",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Ed Ingram",
           "position": "G",
-          "status": "Out"
-        },
-        {
-          "name": "Henry To'oTo'o",
-          "position": "LB",
           "status": "Questionable"
         },
         {
-          "name": "Logan Hall",
-          "position": "DE",
-          "status": "Out"
+          "name": "Marlin Klein",
+          "position": "TE",
+          "status": "Questionable"
+        },
+        {
+          "name": "Xavier Hutchinson",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Tank Dell",
+          "position": "WR",
+          "status": "Questionable"
         }
       ],
       "opponent_injuries": [
         {
           "name": "Trevor Lawrence",
           "position": "QB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Jalen McLeod",
           "position": "LB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Kaevon Merriweather",
           "position": "S",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Cole Van Lanen",
@@ -1760,12 +1755,12 @@
         {
           "name": "Greg Rousseau",
           "position": "LB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Keleki Latu",
           "position": "TE",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Landon Jackson",
@@ -1775,29 +1770,29 @@
       ],
       "opponent_injuries": [
         {
-          "name": "Kyler Gordon",
-          "position": "CB",
-          "status": "Doubtful"
+          "name": "Colston Loveland",
+          "position": "TE",
+          "status": "Questionable"
         },
         {
           "name": "Clark Phillips III",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Cam Lewis",
           "position": "CB",
-          "status": "Out"
-        },
-        {
-          "name": "Colston Loveland",
-          "position": "TE",
-          "status": "Out"
+          "status": "Doubtful"
         },
         {
           "name": "Austin Booker",
           "position": "DE",
-          "status": "Out"
+          "status": "Questionable"
+        },
+        {
+          "name": "Kyler Gordon",
+          "position": "CB",
+          "status": "Doubtful"
         }
       ],
       "game_date": "2026-12-20T01:20Z"
@@ -1815,6 +1810,11 @@
       "moneyline": -174,
       "own_injuries": [
         {
+          "name": "Carson Wentz",
+          "position": "QB",
+          "status": "Questionable"
+        },
+        {
           "name": "Kyle Van Noy",
           "position": "LB",
           "status": "Doubtful"
@@ -1823,38 +1823,33 @@
           "name": "James Pierre",
           "position": "CB",
           "status": "Questionable"
-        },
-        {
-          "name": "Carson Wentz",
-          "position": "QB",
-          "status": "Out"
         }
       ],
       "opponent_injuries": [
+        {
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "status": "Questionable"
+        },
         {
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "status": "Questionable"
         },
         {
-          "name": "Sione Vaki",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "status": "Out"
+          "name": "Ennis Rakestraw Jr.",
+          "position": "CB",
+          "status": "Questionable"
         },
         {
           "name": "Tyler Lacy",
           "position": "DT",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
-          "name": "Blake Miller",
-          "position": "OT",
-          "status": "Out"
+          "name": "DeAndre Carter",
+          "position": "WR",
+          "status": "Questionable"
         }
       ],
       "game_date": "2026-12-21T01:20Z"
@@ -1872,14 +1867,19 @@
       "moneyline": -139,
       "own_injuries": [
         {
+          "name": "Paulson Adebo",
+          "position": "CB",
+          "status": "Questionable"
+        },
+        {
           "name": "Francis Mauigoa",
           "position": "OT",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Darnell Mooney",
           "position": "WR",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Jon Runyan",
@@ -1894,6 +1894,21 @@
       ],
       "opponent_injuries": [
         {
+          "name": "Mike Hall Jr.",
+          "position": "DT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Tytus Howard",
+          "position": "OT",
+          "status": "Questionable"
+        },
+        {
           "name": "Tyson Campbell",
           "position": "CB",
           "status": "Questionable"
@@ -1901,21 +1916,6 @@
         {
           "name": "Quincy Williams",
           "position": "LB",
-          "status": "Questionable"
-        },
-        {
-          "name": "Quinshon Judkins",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "name": "Mike Hall Jr.",
-          "position": "DT",
-          "status": "Out"
-        },
-        {
-          "name": "Tytus Howard",
-          "position": "OT",
           "status": "Questionable"
         }
       ],
@@ -1934,9 +1934,19 @@
       "moneyline": -138,
       "own_injuries": [
         {
-          "name": "Mason Rudolph",
-          "position": "QB",
-          "status": "Out"
+          "name": "Jack Sawyer",
+          "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Sean Murphy-Bunting",
+          "position": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Chris Boswell",
+          "position": "PK",
+          "status": "Questionable"
         },
         {
           "name": "Keeanu Benton",
@@ -1944,18 +1954,8 @@
           "status": "Questionable"
         },
         {
-          "name": "Jack Sawyer",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "name": "Sean Murphy-Bunting",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "name": "Chris Boswell",
-          "position": "PK",
+          "name": "Mason Rudolph",
+          "position": "QB",
           "status": "Out"
         }
       ],
@@ -1963,17 +1963,22 @@
         {
           "name": "Nate Wiggins",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Keyon Martin",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Roger Rosengarten",
           "position": "OT",
           "status": "Questionable"
+        },
+        {
+          "name": "Rashod Bateman",
+          "position": "WR",
+          "status": "Out"
         }
       ],
       "game_date": "2026-12-20T18:00Z"
@@ -1993,7 +1998,7 @@
         {
           "name": "Truman Jones",
           "position": "DE",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Carnell Tate",
@@ -2008,28 +2013,13 @@
       ],
       "opponent_injuries": [
         {
-          "name": "Grover Stewart",
-          "position": "DT",
-          "status": "Doubtful"
-        },
-        {
-          "name": "CJ Allen",
-          "position": "LB",
-          "status": "Doubtful"
+          "name": "Drew Ogletree",
+          "position": "TE",
+          "status": "Questionable"
         },
         {
           "name": "Arden Key",
           "position": "DE",
-          "status": "Out"
-        },
-        {
-          "name": "Drew Ogletree",
-          "position": "TE",
-          "status": "Out"
-        },
-        {
-          "name": "Justin Walley",
-          "position": "CB",
           "status": "Questionable"
         }
       ],
@@ -2048,28 +2038,13 @@
       "moneyline": 116,
       "own_injuries": [
         {
-          "name": "Grover Stewart",
-          "position": "DT",
-          "status": "Doubtful"
-        },
-        {
-          "name": "CJ Allen",
-          "position": "LB",
-          "status": "Doubtful"
+          "name": "Drew Ogletree",
+          "position": "TE",
+          "status": "Questionable"
         },
         {
           "name": "Arden Key",
           "position": "DE",
-          "status": "Out"
-        },
-        {
-          "name": "Drew Ogletree",
-          "position": "TE",
-          "status": "Out"
-        },
-        {
-          "name": "Justin Walley",
-          "position": "CB",
           "status": "Questionable"
         }
       ],
@@ -2077,7 +2052,7 @@
         {
           "name": "Truman Jones",
           "position": "DE",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Carnell Tate",
@@ -2107,24 +2082,39 @@
         {
           "name": "Nate Wiggins",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Keyon Martin",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Roger Rosengarten",
           "position": "OT",
           "status": "Questionable"
+        },
+        {
+          "name": "Rashod Bateman",
+          "position": "WR",
+          "status": "Out"
         }
       ],
       "opponent_injuries": [
         {
-          "name": "Mason Rudolph",
-          "position": "QB",
-          "status": "Out"
+          "name": "Jack Sawyer",
+          "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Sean Murphy-Bunting",
+          "position": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Chris Boswell",
+          "position": "PK",
+          "status": "Questionable"
         },
         {
           "name": "Keeanu Benton",
@@ -2132,18 +2122,8 @@
           "status": "Questionable"
         },
         {
-          "name": "Jack Sawyer",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "name": "Sean Murphy-Bunting",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "name": "Chris Boswell",
-          "position": "PK",
+          "name": "Mason Rudolph",
+          "position": "QB",
           "status": "Out"
         }
       ],
@@ -2162,6 +2142,21 @@
       "moneyline": 117,
       "own_injuries": [
         {
+          "name": "Mike Hall Jr.",
+          "position": "DT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Tytus Howard",
+          "position": "OT",
+          "status": "Questionable"
+        },
+        {
           "name": "Tyson Campbell",
           "position": "CB",
           "status": "Questionable"
@@ -2170,33 +2165,23 @@
           "name": "Quincy Williams",
           "position": "LB",
           "status": "Questionable"
-        },
-        {
-          "name": "Quinshon Judkins",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "name": "Mike Hall Jr.",
-          "position": "DT",
-          "status": "Out"
-        },
-        {
-          "name": "Tytus Howard",
-          "position": "OT",
-          "status": "Questionable"
         }
       ],
       "opponent_injuries": [
         {
+          "name": "Paulson Adebo",
+          "position": "CB",
+          "status": "Questionable"
+        },
+        {
           "name": "Francis Mauigoa",
           "position": "OT",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Darnell Mooney",
           "position": "WR",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Jon Runyan",
@@ -2224,32 +2209,37 @@
       "moneyline": 146,
       "own_injuries": [
         {
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "status": "Questionable"
         },
         {
-          "name": "Sione Vaki",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "status": "Out"
+          "name": "Ennis Rakestraw Jr.",
+          "position": "CB",
+          "status": "Questionable"
         },
         {
           "name": "Tyler Lacy",
           "position": "DT",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
-          "name": "Blake Miller",
-          "position": "OT",
-          "status": "Out"
+          "name": "DeAndre Carter",
+          "position": "WR",
+          "status": "Questionable"
         }
       ],
       "opponent_injuries": [
+        {
+          "name": "Carson Wentz",
+          "position": "QB",
+          "status": "Questionable"
+        },
         {
           "name": "Kyle Van Noy",
           "position": "LB",
@@ -2259,11 +2249,6 @@
           "name": "James Pierre",
           "position": "CB",
           "status": "Questionable"
-        },
-        {
-          "name": "Carson Wentz",
-          "position": "QB",
-          "status": "Out"
         }
       ],
       "game_date": "2026-12-21T01:20Z"
@@ -2281,41 +2266,41 @@
       "moneyline": 153,
       "own_injuries": [
         {
-          "name": "Kyler Gordon",
-          "position": "CB",
-          "status": "Doubtful"
+          "name": "Colston Loveland",
+          "position": "TE",
+          "status": "Questionable"
         },
         {
           "name": "Clark Phillips III",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Cam Lewis",
           "position": "CB",
-          "status": "Out"
-        },
-        {
-          "name": "Colston Loveland",
-          "position": "TE",
-          "status": "Out"
+          "status": "Doubtful"
         },
         {
           "name": "Austin Booker",
           "position": "DE",
-          "status": "Out"
+          "status": "Questionable"
+        },
+        {
+          "name": "Kyler Gordon",
+          "position": "CB",
+          "status": "Doubtful"
         }
       ],
       "opponent_injuries": [
         {
           "name": "Greg Rousseau",
           "position": "LB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Keleki Latu",
           "position": "TE",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Landon Jackson",
@@ -2340,17 +2325,17 @@
         {
           "name": "Trevor Lawrence",
           "position": "QB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Jalen McLeod",
           "position": "LB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Kaevon Merriweather",
           "position": "S",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Cole Van Lanen",
@@ -2365,29 +2350,29 @@
       ],
       "opponent_injuries": [
         {
-          "name": "Dominique Robinson",
+          "name": "Logan Hall",
           "position": "DE",
-          "status": "Out"
-        },
-        {
-          "name": "Marlin Klein",
-          "position": "TE",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Ed Ingram",
           "position": "G",
-          "status": "Out"
-        },
-        {
-          "name": "Henry To'oTo'o",
-          "position": "LB",
           "status": "Questionable"
         },
         {
-          "name": "Logan Hall",
-          "position": "DE",
-          "status": "Out"
+          "name": "Marlin Klein",
+          "position": "TE",
+          "status": "Questionable"
+        },
+        {
+          "name": "Xavier Hutchinson",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Tank Dell",
+          "position": "WR",
+          "status": "Questionable"
         }
       ],
       "game_date": "2026-12-20T18:00Z"
@@ -2407,17 +2392,17 @@
         {
           "name": "Darren Waller",
           "position": "TE",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Devin Lloyd",
           "position": "LB",
-          "status": "Out"
+          "status": "Doubtful"
         },
         {
           "name": "Patrick Jones II",
           "position": "LB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Ikem Ekwonu",
@@ -2427,6 +2412,21 @@
       ],
       "opponent_injuries": [
         {
+          "name": "Cedric Johnson",
+          "position": "DE",
+          "status": "Out"
+        },
+        {
+          "name": "Joe Burrow",
+          "position": "QB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Swayze Bozeman",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
           "name": "Chase Brown",
           "position": "RB",
           "status": "Questionable"
@@ -2434,11 +2434,6 @@
         {
           "name": "Jordan Battle",
           "position": "S",
-          "status": "Questionable"
-        },
-        {
-          "name": "Swayze Bozeman",
-          "position": "LB",
           "status": "Questionable"
         }
       ],
@@ -2457,26 +2452,31 @@
       "moneyline": 181,
       "own_injuries": [
         {
-          "name": "Cobie Durant",
+          "name": "Jake Ferguson",
+          "position": "TE",
+          "status": "Questionable"
+        },
+        {
+          "name": "Shavon Revel Jr.",
           "position": "CB",
           "status": "Questionable"
         },
         {
-          "name": "Jake Ferguson",
-          "position": "TE",
-          "status": "Out"
+          "name": "Cobie Durant",
+          "position": "CB",
+          "status": "Questionable"
         }
       ],
       "opponent_injuries": [
         {
-          "name": "Omar Speights",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
           "name": "Josh Wallace",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
+        },
+        {
+          "name": "Omar Speights",
+          "position": "LB",
+          "status": "Doubtful"
         }
       ],
       "game_date": "2026-12-20T21:25Z"
@@ -2494,29 +2494,29 @@
       "moneyline": 182,
       "own_injuries": [
         {
-          "name": "Kedon Slovis",
-          "position": "QB",
+          "name": "Wydett Williams Jr.",
+          "position": "S",
           "status": "Questionable"
         },
         {
-          "name": "Isaac Seumalo",
-          "position": "G",
-          "status": "Questionable"
-        },
-        {
-          "name": "Karson Sharar",
-          "position": "LB",
+          "name": "Teagan Quitoriano",
+          "position": "TE",
           "status": "Questionable"
         },
         {
           "name": "L.J. Collier",
           "position": "DE",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "name": "Jayden Williams",
           "position": "OT",
-          "status": "Questionable"
+          "status": "Out"
+        },
+        {
+          "name": "Hjalte Froholdt",
+          "position": "C",
+          "status": "Out"
         }
       ],
       "opponent_injuries": [
@@ -2546,24 +2546,24 @@
       "moneyline": 238,
       "own_injuries": [
         {
-          "name": "Maxx Crosby",
-          "position": "DE",
-          "status": "Questionable"
-        },
-        {
           "name": "Darrell Luter Jr.",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "JJ Pegues",
           "position": "DT",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Jack Bech",
           "position": "WR",
-          "status": "Out"
+          "status": "Questionable"
+        },
+        {
+          "name": "Maxx Crosby",
+          "position": "DE",
+          "status": "Questionable"
         },
         {
           "name": "Bryce Cabeldue",
@@ -2575,7 +2575,7 @@
         {
           "name": "Jonathon Cooper",
           "position": "LB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Alex Singleton",
@@ -2603,23 +2603,23 @@
       "moneyline": 249,
       "own_injuries": [
         {
-          "name": "Tyler Shough",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
           "name": "Pete Werner",
           "position": "LB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Barion Brown",
           "position": "WR",
-          "status": "Out"
+          "status": "Doubtful"
         },
         {
           "name": "Martin Emerson Jr.",
           "position": "CB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Tyler Shough",
+          "position": "QB",
           "status": "Out"
         },
         {
@@ -2630,6 +2630,21 @@
       ],
       "opponent_injuries": [
         {
+          "name": "Antoine Winfield Jr.",
+          "position": "S",
+          "status": "Questionable"
+        },
+        {
+          "name": "Justin Skule",
+          "position": "OT",
+          "status": "Questionable"
+        },
+        {
+          "name": "Bucky Irving",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
           "name": "Tristan Wirfs",
           "position": "OT",
           "status": "Questionable"
@@ -2637,21 +2652,6 @@
         {
           "name": "Kameron Johnson",
           "position": "WR",
-          "status": "Out"
-        },
-        {
-          "name": "Bucky Irving",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "name": "Antoine Winfield Jr.",
-          "position": "S",
-          "status": "Out"
-        },
-        {
-          "name": "Justin Skule",
-          "position": "OT",
           "status": "Out"
         }
       ],
@@ -2670,6 +2670,11 @@
       "moneyline": 249,
       "own_injuries": [
         {
+          "name": "Billy Bowman Jr.",
+          "position": "CB",
+          "status": "Questionable"
+        },
+        {
           "name": "Drake London",
           "position": "WR",
           "status": "Questionable"
@@ -2678,18 +2683,13 @@
           "name": "Bijan Robinson",
           "position": "RB",
           "status": "Questionable"
-        },
-        {
-          "name": "Billy Bowman Jr.",
-          "position": "CB",
-          "status": "Out"
         }
       ],
       "opponent_injuries": [
         {
-          "name": "Treylon Burks",
-          "position": "WR",
-          "status": "Doubtful"
+          "name": "Charles Omenihu",
+          "position": "DE",
+          "status": "Questionable"
         },
         {
           "name": "Quan Martin",
@@ -2697,14 +2697,9 @@
           "status": "Doubtful"
         },
         {
-          "name": "Drew Stevens",
-          "position": "PK",
-          "status": "Out"
-        },
-        {
-          "name": "Charles Omenihu",
-          "position": "DE",
-          "status": "Out"
+          "name": "Treylon Burks",
+          "position": "WR",
+          "status": "Doubtful"
         }
       ],
       "game_date": "2026-12-20T18:00Z"
@@ -2722,19 +2717,19 @@
       "moneyline": 416,
       "own_injuries": [
         {
+          "name": "Kimani Vidal",
+          "position": "RB",
+          "status": "Doubtful"
+        },
+        {
           "name": "Tre' Harris",
           "position": "WR",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Daiyan Henley",
           "position": "LB",
-          "status": "Out"
-        },
-        {
-          "name": "Kimani Vidal",
-          "position": "RB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Donte Jackson",
@@ -2751,7 +2746,7 @@
         {
           "name": "Deommodore Lenoir",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Deebo Samuel Sr.",
@@ -2781,54 +2776,44 @@
         {
           "name": "Riq Woolen",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Kelee Ringo",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Dallas Goedert",
           "position": "TE",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Darius Cooper",
           "position": "WR",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
-          "name": "Joe Milton III",
-          "position": "QB",
-          "status": "Doubtful"
+          "name": "Eli Stowers",
+          "position": "TE",
+          "status": "Questionable"
         }
       ],
       "opponent_injuries": [
         {
-          "name": "Ty Okada",
-          "position": "S",
-          "status": "Out"
-        },
-        {
           "name": "Nehemiah Pritchett",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "DeMarcus Lawrence",
           "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Ty Okada",
+          "position": "S",
           "status": "Out"
-        },
-        {
-          "name": "Tyrice Knight",
-          "position": "LB",
-          "status": "Questionable"
-        },
-        {
-          "name": "Josh Jobe",
-          "position": "CB",
-          "status": "Questionable"
         }
       ],
       "game_date": "2026-12-19T22:00Z"
@@ -2840,28 +2825,23 @@
       "opponent": "Kansas City Chiefs",
       "opponent_abbr": "KC",
       "is_home": false,
-      "combined_prob": 0.15826060286576893,
-      "model_prob": 0.14400000000000002,
-      "market_prob": 0.1725212057315378,
-      "moneyline": 457,
+      "combined_prob": 0.16162453377538333,
+      "model_prob": null,
+      "market_prob": 0.16162453377538333,
+      "moneyline": 495,
       "own_injuries": [
         {
-          "name": "Tommy DeVito",
-          "position": "QB",
+          "name": "Reggie Gilliam",
+          "position": "FB",
           "status": "Questionable"
         },
         {
-          "name": "DeMario Douglas",
-          "position": "WR",
-          "status": "Questionable"
+          "name": "Drake Maye",
+          "position": "QB",
+          "status": "Out"
         }
       ],
       "opponent_injuries": [
-        {
-          "name": "L'Jarius Sneed",
-          "position": "CB",
-          "status": "Questionable"
-        },
         {
           "name": "Jaylon Moore",
           "position": "OT",
@@ -2873,8 +2853,13 @@
           "status": "Questionable"
         },
         {
-          "name": "Jeffrey Bassa",
-          "position": "LB",
+          "name": "Felix Anudike-Uzomah",
+          "position": "DE",
+          "status": "Doubtful"
+        },
+        {
+          "name": "Omarr Norman-Lott",
+          "position": "DT",
           "status": "Questionable"
         }
       ],
@@ -2893,22 +2878,12 @@
       "moneyline": 700,
       "own_injuries": [
         {
-          "name": "Jalen Reagor",
-          "position": "WR",
+          "name": "Dante Trader Jr.",
+          "position": "S",
           "status": "Questionable"
         },
         {
-          "name": "Dante Trader Jr.",
-          "position": "S",
-          "status": "Out"
-        },
-        {
           "name": "Ollie Gordon II",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "name": "Jaylen Wright",
           "position": "RB",
           "status": "Questionable"
         },
@@ -2916,23 +2891,33 @@
           "name": "Jonah Savaiinaea",
           "position": "G",
           "status": "Questionable"
+        },
+        {
+          "name": "Jalen Reagor",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "status": "Questionable"
         }
       ],
       "opponent_injuries": [
         {
           "name": "Brandon Cisse",
           "position": "CB",
-          "status": "Out"
+          "status": "Doubtful"
+        },
+        {
+          "name": "Aaron Banks",
+          "position": "G",
+          "status": "Questionable"
         },
         {
           "name": "Josh Jacobs",
           "position": "RB",
           "status": "Questionable"
-        },
-        {
-          "name": "Aaron Banks",
-          "position": "G",
-          "status": "Out"
         }
       ],
       "game_date": "2026-12-20T18:00Z"
@@ -2954,43 +2939,43 @@
         {
           "name": "Brandon Cisse",
           "position": "CB",
-          "status": "Out"
+          "status": "Doubtful"
+        },
+        {
+          "name": "Aaron Banks",
+          "position": "G",
+          "status": "Questionable"
         },
         {
           "name": "Josh Jacobs",
           "position": "RB",
           "status": "Questionable"
-        },
-        {
-          "name": "Aaron Banks",
-          "position": "G",
-          "status": "Out"
         }
       ],
       "opponent_injuries": [
         {
-          "name": "Jalen Reagor",
-          "position": "WR",
+          "name": "Dante Trader Jr.",
+          "position": "S",
           "status": "Questionable"
         },
         {
-          "name": "Dante Trader Jr.",
-          "position": "S",
-          "status": "Out"
-        },
-        {
           "name": "Ollie Gordon II",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "name": "Jaylen Wright",
           "position": "RB",
           "status": "Questionable"
         },
         {
           "name": "Jonah Savaiinaea",
           "position": "G",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jalen Reagor",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "name": "Jaylen Wright",
+          "position": "RB",
           "status": "Questionable"
         }
       ],
@@ -3003,16 +2988,11 @@
       "opponent": "New England Patriots",
       "opponent_abbr": "NE",
       "is_home": true,
-      "combined_prob": 0.8412393971342311,
-      "model_prob": 0.855,
-      "market_prob": 0.8274787942684622,
-      "moneyline": -620,
+      "combined_prob": 0.8383754662246166,
+      "model_prob": null,
+      "market_prob": 0.8383754662246166,
+      "moneyline": -680,
       "own_injuries": [
-        {
-          "name": "L'Jarius Sneed",
-          "position": "CB",
-          "status": "Questionable"
-        },
         {
           "name": "Jaylon Moore",
           "position": "OT",
@@ -3024,21 +3004,26 @@
           "status": "Questionable"
         },
         {
-          "name": "Jeffrey Bassa",
-          "position": "LB",
+          "name": "Felix Anudike-Uzomah",
+          "position": "DE",
+          "status": "Doubtful"
+        },
+        {
+          "name": "Omarr Norman-Lott",
+          "position": "DT",
           "status": "Questionable"
         }
       ],
       "opponent_injuries": [
         {
-          "name": "Tommy DeVito",
-          "position": "QB",
+          "name": "Reggie Gilliam",
+          "position": "FB",
           "status": "Questionable"
         },
         {
-          "name": "DeMario Douglas",
-          "position": "WR",
-          "status": "Questionable"
+          "name": "Drake Maye",
+          "position": "QB",
+          "status": "Out"
         }
       ],
       "game_date": "2026-12-22T01:15Z"
@@ -3056,56 +3041,46 @@
       "moneyline": -680,
       "own_injuries": [
         {
-          "name": "Ty Okada",
-          "position": "S",
-          "status": "Out"
-        },
-        {
           "name": "Nehemiah Pritchett",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "DeMarcus Lawrence",
           "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "name": "Ty Okada",
+          "position": "S",
           "status": "Out"
-        },
-        {
-          "name": "Tyrice Knight",
-          "position": "LB",
-          "status": "Questionable"
-        },
-        {
-          "name": "Josh Jobe",
-          "position": "CB",
-          "status": "Questionable"
         }
       ],
       "opponent_injuries": [
         {
           "name": "Riq Woolen",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Kelee Ringo",
           "position": "CB",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Dallas Goedert",
           "position": "TE",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
           "name": "Darius Cooper",
           "position": "WR",
-          "status": "Out"
+          "status": "Questionable"
         },
         {
-          "name": "Joe Milton III",
-          "position": "QB",
-          "status": "Doubtful"
+          "name": "Eli Stowers",
+          "position": "TE",
+          "status": "Questionable"
         }
       ],
       "game_date": "2026-12-19T22:00Z"
