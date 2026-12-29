@@ -4291,19 +4291,174 @@
           "combined_prob": 0.7250908288087918
         }
       ],
-      "resolved": false,
-      "resolved_at": null,
-      "results": null
+      "resolved": true,
+      "resolved_at": "2026-12-29T20:40:02.732244+00:00",
+      "results": {
+        "favorites_correct": 13,
+        "favorites_total": 16,
+        "top3_hits": 2,
+        "top3_total": 3,
+        "picks_graded": [
+          {
+            "abbr": "HOU",
+            "team": "Houston Texans",
+            "opponent_abbr": "PHI",
+            "is_home": false,
+            "combined_prob": 0.7472770713766504,
+            "won": true
+          },
+          {
+            "abbr": "NO",
+            "team": "New Orleans Saints",
+            "opponent_abbr": "ARI",
+            "is_home": true,
+            "combined_prob": 0.7331154606563859,
+            "won": true
+          },
+          {
+            "abbr": "MIN",
+            "team": "Minnesota Vikings",
+            "opponent_abbr": "WSH",
+            "is_home": true,
+            "combined_prob": 0.7250908288087918,
+            "won": false
+          },
+          {
+            "abbr": "DET",
+            "team": "Detroit Lions",
+            "opponent_abbr": "NYG",
+            "is_home": true,
+            "combined_prob": 0.7135075683932788,
+            "won": true
+          },
+          {
+            "abbr": "CIN",
+            "team": "Cincinnati Bengals",
+            "opponent_abbr": "IND",
+            "is_home": false,
+            "combined_prob": 0.7048118950983453,
+            "won": true
+          },
+          {
+            "abbr": "TB",
+            "team": "Tampa Bay Buccaneers",
+            "opponent_abbr": "ATL",
+            "is_home": false,
+            "combined_prob": 0.6661748420911169,
+            "won": true
+          },
+          {
+            "abbr": "CAR",
+            "team": "Carolina Panthers",
+            "opponent_abbr": "PIT",
+            "is_home": false,
+            "combined_prob": 0.6159483559258374,
+            "won": true
+          },
+          {
+            "abbr": "LAC",
+            "team": "Los Angeles Chargers",
+            "opponent_abbr": "MIA",
+            "is_home": false,
+            "combined_prob": 0.6134900929928564,
+            "won": true
+          },
+          {
+            "abbr": "SF",
+            "team": "San Francisco 49ers",
+            "opponent_abbr": "KC",
+            "is_home": false,
+            "combined_prob": 0.6109241272388517,
+            "won": false
+          },
+          {
+            "abbr": "CHI",
+            "team": "Chicago Bears",
+            "opponent_abbr": "GB",
+            "is_home": true,
+            "combined_prob": 0.6093103525713003,
+            "won": true
+          },
+          {
+            "abbr": "BUF",
+            "team": "Buffalo Bills",
+            "opponent_abbr": "DEN",
+            "is_home": false,
+            "combined_prob": 0.6008650129795212,
+            "won": true
+          },
+          {
+            "abbr": "SEA",
+            "team": "Seattle Seahawks",
+            "opponent_abbr": "LAR",
+            "is_home": true,
+            "combined_prob": 0.5877615540883697,
+            "won": true
+          },
+          {
+            "abbr": "BAL",
+            "team": "Baltimore Ravens",
+            "opponent_abbr": "CLE",
+            "is_home": true,
+            "combined_prob": 0.5866556242354002,
+            "won": true
+          },
+          {
+            "abbr": "JAX",
+            "team": "Jacksonville Jaguars",
+            "opponent_abbr": "DAL",
+            "is_home": false,
+            "combined_prob": 0.5802877520190576,
+            "won": true
+          },
+          {
+            "abbr": "LV",
+            "team": "Las Vegas Raiders",
+            "opponent_abbr": "TEN",
+            "is_home": true,
+            "combined_prob": 0.5188149872988993,
+            "won": true
+          },
+          {
+            "abbr": "NE",
+            "team": "New England Patriots",
+            "opponent_abbr": "NYJ",
+            "is_home": false,
+            "combined_prob": 0.5001186475494023,
+            "won": false
+          }
+        ],
+        "top3_graded": [
+          {
+            "abbr": "HOU",
+            "team": "Houston Texans",
+            "combined_prob": 0.7472770713766504,
+            "won": true
+          },
+          {
+            "abbr": "NO",
+            "team": "New Orleans Saints",
+            "combined_prob": 0.7331154606563859,
+            "won": true
+          },
+          {
+            "abbr": "MIN",
+            "team": "Minnesota Vikings",
+            "combined_prob": 0.7250908288087918,
+            "won": false
+          }
+        ]
+      }
     }
   },
   "summary": {
-    "weeks_resolved": 15,
-    "favorites_correct": 144,
-    "favorites_total": 222,
-    "favorite_accuracy": 0.6486486486486487,
-    "top3_hits": 34,
-    "top3_total": 45,
-    "top3_accuracy": 0.7555555555555555,
+    "weeks_resolved": 16,
+    "favorites_correct": 157,
+    "favorites_total": 238,
+    "favorite_accuracy": 0.6596638655462185,
+    "top3_hits": 36,
+    "top3_total": 48,
+    "top3_accuracy": 0.75,
     "weekly": [
       {
         "week_number": 1,
@@ -4408,6 +4563,13 @@
         "favorites_correct": 8,
         "favorites_total": 16,
         "top3_hits": 3,
+        "top3_total": 3
+      },
+      {
+        "week_number": 16,
+        "favorites_correct": 13,
+        "favorites_total": 16,
+        "top3_hits": 2,
         "top3_total": 3
       }
     ]
